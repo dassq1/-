@@ -1,0 +1,39 @@
+package code0407;
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+
+class ATM {
+	Account act ;
+	public ATM() {
+		act=new Account("000","test","111",500);
+		
+	}
+	
+	protected void welcome() {
+		String str="-----------------------";
+		System.out.println(str+"\n");
+		System.out.println("1.取款"+"2.查询"+"3.存款"+"4.退出系统"+"\n");
+		System.out.println(str+"\n");
+	}
+	protected void loadSys() throws Exception{
+		String card,pwd;
+		int counter=0;
+		BufferedReader br= new BufferedReader(new InputStreamReader(System.in));
+		do {
+			System.out.println("请输入卡号:");
+			card=br.readLine();
+			System.out.println("请输入密码:");
+			pwd=br.readLine();
+			if(!isRight(card,pwd)) {
+				System.out.println("卡号或密码有误")
+				counter++;
+			}else {
+				sysOpter();
+			}
+		}while(counter<3);
+		System.exit(1);
+		
+	}
+
+}

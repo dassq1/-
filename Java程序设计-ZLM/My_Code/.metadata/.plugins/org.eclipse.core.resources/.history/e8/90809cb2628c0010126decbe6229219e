@@ -1,0 +1,17 @@
+/**
+ * @author Administrator
+ * @version
+ * @param
+ */
+package xu;
+
+public class Demo1 {
+
+	public static void main(String args[]) {
+		System.out.println("\u0042");
+		
+		double num=3.98;
+		int num = (int)num;
+		
+	}
+}

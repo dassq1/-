@@ -1,0 +1,45 @@
+# Node.js 依赖
+node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Java 编译产物
+target/
+*.class
+
+# C++ 编译产物
+Debug/
+Release/
+*.obj
+*.o
+*.exe
+
+# IDE 配置
+.idea/
+.vs/
+
+# 环境变量
+.env
+.env.*
+
+# 日志
+*.log
+
+
+# Eclipse 工作区元数据
+.metadata/
+
+# Eclipse 项目本地设置
+.settings/
+
+# Java 编译输出
+bin/
+target/
+*.class
+
+# 本地保留的软件破解工具
+EasyMusic/tools/Navicat Premium v17.0.3/Crack/
